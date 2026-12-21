@@ -28,8 +28,6 @@ I learn by building small projects and love to do open source contributions. Alw
 
 <p align="center">
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=gauransh443&show_icons=true&hide_border=false&bg_color=050814&title_color=00e5ff&text_color=ffffff&icon_color=00e5ff&border_color=1d4273" alt="GitHub Stats"/>
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gauransh443&layout=compact&bg_color=050814&title_color=00e5ff&text_color=ffffff&border_color=1d4273" alt="Top Languages"/>
-</p>
 
 
 
