@@ -23,11 +23,18 @@ I learn by building small projects and love to do open source contributions. Alw
 
 ---
 
+
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=gauransh443&show_icons=true&hide_border=false&bg_color=050814&title_color=00e5ff&text_color=ffffff&icon_color=00e5ff&border_color=1d4273&include_all_commits=false&count_private=false" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=gauransh443&layout=compact&hide_border=false&bg_color=050814&title_color=00e5ff&text_color=ffffff&border_color=1d4273" alt="Top Languages"/>
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=gauransh443&show_icons=true&hide_border=false&bg_color=050814&title_color=00e5ff&text_color=ffffff&icon_color=00e5ff&border_color=1d4273" alt="GitHub Stats"/>
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gauransh443&layout=compact&bg_color=050814&title_color=00e5ff&text_color=ffffff&border_color=1d4273" alt="Top Languages"/>
+</p>
+
+
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gauransh443&background=050814&border=1d4273&stroke=00e5ff&ring=00e5ff&fire=00e5ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00e5ff&sideLabels=00e5ff&dates=ffffff" alt="GitHub Contribution Streak"/>
 </p>
 
 
